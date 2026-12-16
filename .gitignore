@@ -1,0 +1,13 @@
+node_modules/
+.env
+.tokens/
+.session/
+exports/
+contatos.json
+contatos.txt
+*.csv
+*.xlsx
+sessions/
+tokens/
+.wppconnect/
+*.log
